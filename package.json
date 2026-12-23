@@ -20,7 +20,7 @@
     "pack": "rm -f com-klodnicki-pydt-notifier*.tgz && npm pack && mv com-klodnicki-pydt-notifier*.tgz com-klodnicki-pydt-notifier.tgz"
   },
   "devDependencies": {
-    "@types/body-parser": "^1.19.0",
+    "@types/body-parser": "^2.0.0",
     "@types/express": "^5.0.0",
     "@types/fs-extra": "^11.0.0",
     "@types/handlebars": "^4.1.0",
